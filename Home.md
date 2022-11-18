@@ -1,1 +1,1 @@
-Welcome to the khe-2023 wiki!
+Hello, this wiki exists to document how this repository works or should work, mostly architecturally and conceptually, since the technical details probably make more sense in readme files or code comments. I don't really know what to put for the home page but you have to have one I guess so here we are. There's a table of contents over on the right which might be helpful
