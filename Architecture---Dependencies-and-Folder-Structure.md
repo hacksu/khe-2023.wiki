@@ -16,13 +16,13 @@ This is a website built with Next.js, which is a library that automatically turn
 
 The folder structure, which is a very common one for Next.js projects, looks like this:
 
-![image](https://user-images.githubusercontent.com/49729978/202820810-e7372f11-04a0-4523-82a1-f44faffdf57b.png)
+![image](https://user-images.githubusercontent.com/49729978/202823569-a79f128d-06d1-443c-b472-441440c27bf3.png)
 
 ## Web
 
 The web project is architected almost exactly like the one above, except that since its purpose is to deliver reusable React components, focus less on the "pages" directory.
 
-## Finally, a few more global development concerns:
+## Finally, a few more global monorepo concerns:
 
 Dependencies are installed and managed by the program **npm**, which is also the name of [the website that distributes them](https://www.npmjs.com/). Each project within the monorepo is defined as an npm workspace, meaning that npm (the package manager) knows that each is a separate thing, and you can run commands in specific workspaces with the `-w projects/[project name]` flag. Turborepo, an application used to efficiently build monorepo code, also knows about workspaces, and you can pass their names to its `--filter` argument to get it to run commands for only specific workspaces. The readme gives some practical examples of this stuff too.
 
