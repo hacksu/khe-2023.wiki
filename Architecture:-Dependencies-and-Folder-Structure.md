@@ -16,7 +16,7 @@ This is a website built with Next.js, which is a library that automatically turn
 
 Next.js uses file system-based routing, which means that it automatically turns the components in the "pages" directory into... pages; except for the files _app.tsx and _document.tsx, which are special containers that go around the other pages. The rest of the directory structure is customizable; it currently looks like this:
 
-![image](https://user-images.githubusercontent.com/49729978/202823569-a79f128d-06d1-443c-b472-441440c27bf3.png)
+![image](https://user-images.githubusercontent.com/49729978/202825050-badb374b-9ba8-49d3-9f47-025761473fe2.png)
 
 ## Web
 
