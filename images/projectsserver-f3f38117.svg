@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 0 260 300"><defs><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512" id="file">    <!--! Font Awesome Pro 6.2.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+    <path d="M0 64C0 28.65 28.65 0 64 0H229.5C246.5 0 262.7 6.743 274.7 18.75L365.3 109.3C377.3 121.3 384 137.5 384 154.5V448C384 483.3 355.3 512 320 512H64C28.65 512 0 483.3 0 448V64zM336 448V160H256C238.3 160 224 145.7 224 128V48H64C55.16 48 48 55.16 48 64V448C48 456.8 55.16 464 64 464H320C328.8 464 336 456.8 336 448z"></path>
+</svg><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512" id="folder">    <!--! Font Awesome Pro 6.2.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2022 Fonticons, Inc. -->
+    <path d="M572.6 270.3l-96 192C471.2 473.2 460.1 480 447.1 480H64c-35.35 0-64-28.66-64-64V96c0-35.34 28.65-64 64-64h117.5c16.97 0 33.25 6.742 45.26 18.75L275.9 96H416c35.35 0 64 28.66 64 64v32h-48V160c0-8.824-7.178-16-16-16H256L192.8 84.69C189.8 81.66 185.8 80 181.5 80H64C55.18 80 48 87.18 48 96v288l71.16-142.3C124.6 230.8 135.7 224 147.8 224h396.2C567.7 224 583.2 249 572.6 270.3z"></path>
+</svg></defs><rect x="-5" y="-5" width="260" height="300" fill="white"></rect><g transform="translate(0 0)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">server</text></g><g transform="translate(10 10)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">src</text></g><g transform="translate(20 20)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">data</text></g><g transform="translate(30 30)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">includes</text></g><g transform="translate(40 40)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">reusable zod schemas</text></g><g transform="translate(30 50)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">models</text></g><g transform="translate(40 60)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">zod schema for "ticket" objects</text></g><g transform="translate(40 70)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">zod schema for "user" objects</text></g><g transform="translate(40 80)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">...</text></g><g transform="translate(20 90)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">models</text></g><g transform="translate(30 100)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">tickets</text></g><g transform="translate(40 110)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">mongoose database models for tickets</text></g><g transform="translate(40 120)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">tRPC procedures for transferring ticket objects</text></g><g transform="translate(30 130)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">users</text></g><g transform="translate(40 140)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">mongoose database models for users</text></g><g transform="translate(40 150)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">tRPC procedures for transferring user objects</text></g><g transform="translate(20 160)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">services</text></g><g transform="translate(30 170)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">authentication</text></g><g transform="translate(40 180)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">handlers for logging in/out</text></g><g transform="translate(30 190)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">permissions</text></g><g transform="translate(40 200)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">define and enforce user permissions within login sessions</text></g><g transform="translate(20 210)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">utils</text></g><g transform="translate(30 220)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">mongo</text></g><g transform="translate(40 230)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">mongodb setup</text></g><g transform="translate(30 240)">
+    <use x="0" y="2" width="8" height="8" href="#folder"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">trpc</text></g><g transform="translate(40 250)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">tRPC setup</text></g><g transform="translate(30 260)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">server setup and configuration</text></g><g transform="translate(20 270)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">server startup/entrypoint files</text></g><g transform="translate(10 280)">
+    <use x="0" y="2" width="8" height="8" href="#file"></use>
+
+    <text dominant-baseline="middle" x="12" y="7" font-size="6" font-family="sans-serif">server npm project configuration files</text></g></svg>
