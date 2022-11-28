@@ -21,7 +21,7 @@ Dependencies are installed and managed by the program **npm**, which is also the
 
 ## projects/server
 
-![file tree](images/projectsserver-f3f38117.svg)
+<img width="400" height="auto" src="images/projectsserver-f3f38117.svg">
 
 This project is a Node.js server program written in TypeScript that uses Express to manage user sessions, execute middleware (helper functions triggered for each incoming request), and provide a couple of simple routes. It defines procedures for handling communication with clients with the tRPC library. It defines schemas for the objects that will be passed back and forth between the client and the server with the zod library. It defines schemas for the objects that will be persistently stored in MongoDB with the mongoose library.
 
@@ -30,7 +30,7 @@ Note: while the project is in development, this program also creates a reverse p
 
 ## projects/staff
 
-![file tree](images/projectsstaff-a5a6c222.svg)
+<img width="400" height="auto" src="images/projectsstaff-a5a6c222.svg">
 
 This is a website built with Next.js, which is a library that automatically turns React components into web pages. React components are reusable user interface elements. They are defined by functions that return HTML elements and/or other React components and automatically update themselves based on the variables within their internal state; React components can also be classes, but we are not planning on using those. We are using a bunch of existing React components defined by the library Mantine whenever possible to avoid having to write them ourselves. This website communicates with the server project by invoking the tRPC procedures it defines.
 
